@@ -2,6 +2,8 @@
 
 A full-stack crowdfunding / creator-support platform (inspired by "Buy Me a Coffee") built with **Next.js**, **NextAuth**, **Razorpay**, and **MongoDB**. Fans can support their favourite creators by sending them money with a personal message, and every creator gets their own public page with a live supporter leaderboard.
 
+**🔗 Live Demo:** [https://get-me-a-chai-neon.vercel.app](https://get-me-a-chai-neon.vercel.app)
+
 ## Features
 
 - **GitHub authentication** — sign in with GitHub via NextAuth; users are stored in MongoDB
