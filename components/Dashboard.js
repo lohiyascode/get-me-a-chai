@@ -8,7 +8,7 @@ import 'react-toastify/dist/ReactToastify.css';
 import { Bounce } from 'react-toastify';
 
 const Dashboard = () => {
-    const { data: session, update } = useSession()
+    const { data: session, update ,status} = useSession()
     const router = useRouter()
     const [form, setform] = useState({})
 
